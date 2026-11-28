@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/TechCasey/TechCasey/main/assets/profile-banner.svg" width="100%" alt="Casey lee - Embedded Firmware Engineer" />
+<img src="https://raw.githubusercontent.com/TechCasey/TechCasey/main/assets/profile-banner.svg" width="100%" alt="Casey lee - 嵌入式开发工程师 与 产品经理" />
 
 <br />
 
@@ -9,12 +9,13 @@
 <h1 align="center">Casey lee</h1>
 
 <p align="center">
-  <strong>嵌入式固件工程师 · Embedded Firmware Engineer</strong><br />
-  MCU / RTOS / CAN-bus · 农业装备与工业电子
+  <strong>嵌入式开发工程师 × 产品经理</strong><br />
+  Embedded Engineer &amp; Product Thinker<br />
+  把需求想清楚，也把固件写进现场
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-看机会-2ea44f?style=for-the-badge" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Status-Building-6c63ff?style=for-the-badge" alt="Building" />
   <img src="https://img.shields.io/github/followers/TechCasey?style=for-the-badge&label=followers&color=6c63ff&logo=github&logoColor=white" alt="Followers" />
   <img src="https://img.shields.io/github/repos/TechCasey?style=for-the-badge&label=public%20repos&color=0891b2" alt="Public repos" />
 </p>
@@ -29,41 +30,48 @@
 
 ---
 
-## 🎯 求职意向 / Open to Work
+## 🧭 我的定位
 
-<!-- TODO: 以下为草稿，请按你的真实期望修改岗位、地点与合作方式 -->
+<!-- TODO: 这三条是定位草稿，可按你真实的产品/工程经历改写 -->
 
-| 项目 | 内容 |
+| 维度 | 说明 |
 | :--- | :--- |
-| 目标岗位 | 嵌入式软件工程师 / 固件工程师 / 车载电子或物联网控制器方向 |
-| 核心价值 | 从 0 到 1 搭建控制器固件架构；CAN 通信与 OTA 升级；多传感器信号链；现场问题定位 |
-| 合作方式 | 全职机会优先，也欢迎长期项目合作；远程或现场均可沟通 |
-| 联系我 | [lqz8802@gmail.com](mailto:lqz8802@gmail.com)，通常会在 1-2 个工作日内回复 |
+| 🔌 嵌入式开发 | 面向 GD32 / STM32 平台的实时固件：RTOS 任务设计、CAN 通信、多传感器采集、OTA 与现场调试。 |
+| 🧠 产品视角 | 从场景和问题出发定义功能边界，把模糊需求拆成可验证的方案，再落成可维护、可交付的工程。 |
+| 📦 交付方式 | 按“问题定义 → 方案拆解 → 原型验证 → 文档沉淀”推进，输出代码、文档与可复用的工程模板。 |
+
+## 🔨 Now / 正在做
+
+<!-- TODO: 以下为展示草稿，请替换成你当前真实在做的事 -->
+
+- 整理 `Controller-FreeRTOS`：把车规控制器里的 RTOS 模式拆成可独立学习的模块与速查文档
+- 完善传感器 Demo 系列：肥料检测、播种计数、姿态监测，把 ADC / 定时器 / CAN 的实践串起来
+- 探索指针仪表读数识别：从图像预处理到表盘校正、指针拟合的完整视觉链路
+- 记录工程笔记：看门狗策略、CAN OTA 环形缓冲、共享串口的互斥保护
 
 ---
 
 ## 📌 个人简介
 
-我构建面向农业装备与工业电子的实时嵌入式系统，工作覆盖架构设计、固件实现、调试验证到现场部署的完整链路。近年来主要围绕 GD32 / STM32 平台、FreeRTOS / RT-Thread、CAN 总线通信与 OTA 升级做工程化实践，同时也在探索基于 Python 的仪表读数视觉识别。
+我既写固件，也做产品定义。面向农业装备与工业电子，我把真实场景里的问题拆成清晰的软硬件边界：前面想清楚用户要什么、系统该做什么，后面把 RTOS 任务、CAN 通信、传感器信号链和升级机制落到板子上，并验证到现场可用。
 
 <details>
 <summary>更多一点关于我</summary>
 
 - GitHub 活跃自 **2021 年**，目前有 **12 个公开仓库**
-- 当前关注：车规级 MCU、RTOS 内部机制、CAN OTA、传感器信号处理、边缘视觉
-- 编码之外：喜欢把调试过程和工程模式写成可复用的文档与模板
+- 关注方向：车规级 MCU、RTOS 内部机制、CAN OTA、传感器信号处理、边缘视觉
+- 编码之外：习惯把调试过程和工程模式写成文档，让下一次交付更省力
 
 </details>
 
-### 我能带来什么
+### 产品化方法
 
-<!-- TODO: 下面三条是展示用草稿，如有真实项目数据（交付数量、良率、效率提升等）请替换 -->
-
-| 能力 | 说明 |
+| 阶段 | 我关注什么 |
 | :--- | :--- |
-| 🧩 固件架构 | 按业务边界划分 RTOS 任务与队列，硬件抽象与业务逻辑解耦，便于移植、调试与迭代。 |
-| 📡 通信与升级 | CAN 2.0B / CAN FD、UART / RS485、SPI / I²C；环形缓冲 + CRC16 的 CAN OTA 工程实践。 |
-| 🔍 现场问题定位 | J-Link / SEGGER RTT、独立看门狗与外部监控芯片组合，把偶发故障变成可复现的工程案例。 |
+| ① 问题定义 | 这个场景真正要解决什么？边界条件、失效模式与现场约束是什么？ |
+| ② 方案拆解 | 按关注点划分任务与模块，硬件抽象和业务逻辑解耦，接口先定义再实现。 |
+| ③ 原型验证 | 用 Demo 快速打通信号链与通信链路，把“能跑”推进到“可复现、可调试”。 |
+| ④ 文档沉淀 | README、注解源码与速查卡同步更新，把一次性经验变成可复用资产。 |
 
 ---
 
@@ -92,29 +100,29 @@
 ### 1. [Controller-FreeRTOS](https://github.com/TechCasey/Controller-FreeRTOS)
 > 车规级 GD32A50x + FreeRTOS V10.2.1 工程模式参考
 
-- 四个独立模块：RTOS 基础、CAN OTA、UART-DMA、双看门狗
-- 关键设计：CAN 接收环形缓冲、互斥量保护共享串口、FWDGT + 外部 SGM706 双重监控
+- 解决的问题：把散落在量产代码里的 RTOS 用法，整理成可独立学习、可复用的工程模式
+- 看点：RTOS 基础、CAN OTA、UART-DMA、双看门狗四个模块；环形缓冲、互斥串口、FWDGT + SGM706 双重监控
 - 技术栈：`C` `FreeRTOS` `GD32A50x (Cortex-M33)` `Keil MDK`
 
 ### 2. [Fertilizer-Sensor](https://github.com/TechCasey/Fertilizer-Sensor)
 > 基于 GD32F407 + FreeRTOS 的肥料成分实时检测 Demo
 
-- ADC 多通道采集光电传感器信号，PID 算法调节 LED 光强（DAC 输出）
-- CAN 总线上报检测结果，IWDG 防跑飞，Bootloader 支持 OTA 升级
+- 解决的问题：用光电传感与可控光源，实时判断肥料成分并上报结果
+- 看点：ADC 多通道采样、PID 调节 LED 光强、CAN 上报、IWDG 与 OTA Bootloader
 - 技术栈：`C` `FreeRTOS` `ADC / DAC` `CAN`
 
 ### 3. [Seed-Counter-Sensor](https://github.com/TechCasey/Seed-Counter-Sensor)
 > 基于 GD32F407 + FreeRTOS 的播种计数传感器 Demo
 
-- 定时器输入捕获检测脉冲宽度，实现种子计数与重播率 / 漏播率计算
-- RGB LED 状态指示、CAN 数据上报、多作物参数配置、OTA 升级
+- 解决的问题：在播种场景下准确计数，并识别重播、漏播
+- 看点：定时器输入捕获测脉宽、计数算法、CAN 上报、RGB 状态指示与 OTA 升级
 - 技术栈：`C` `FreeRTOS` `定时器输入捕获` `CAN`
 
 ### 4. [PointerMeter-Recognition](https://github.com/TechCasey/PointerMeter-Recognition)
 > 基于图像处理的指针式仪表读数识别
 
-- 图像预处理（去雾 / 去雨 / 超分）、表盘显著性分割与透视校正
-- Freeman 链码 + 椭圆拟合定位指针，计算最终读数
+- 解决的问题：让指针式仪表也能被自动、稳定地读数
+- 看点：去雾/去雨/超分预处理、显著性分割与透视校正、Freeman 链码 + 椭圆拟合
 - 技术栈：`Python` `OpenCV / 图像处理` `几何拟合`
 
 <details>
@@ -136,21 +144,23 @@
 
 ---
 
-## 🤝 开源贡献
+## 🤝 开源方式
 
-目前暂无已合并的公开 Pull Request。我的开源方式主要是把可复用的工程模板、传感器 Demo 和调试经验公开在仓库里，欢迎通过 Issue 或 PR 交流。
+目前暂无已合并的公开 Pull Request。我更习惯把可复用的工程模板、传感器 Demo 和调试笔记公开在仓库里；如果你在项目里用到，或者想一起打磨某个模块，欢迎 Issue / PR 交流。
 
 ---
 
-## ✍️ 博客与作品
+## ✍️ 作品与笔记
 
 - 个人主页 / 作品集：[techcasey.github.io/TechCasey](https://techcasey.github.io/TechCasey/)
-- 技术笔记：整理在各项目 README 中，例如 [FreeRTOS 工程模式说明](https://github.com/TechCasey/Controller-FreeRTOS#readme)
+- 工程笔记：写在各项目 README 里，例如 [FreeRTOS 工程模式说明](https://github.com/TechCasey/Controller-FreeRTOS#readme)
 - 独立博客：暂未开设，后续会补充
 
 ---
 
-## 📫 联系方式与社交账号
+## 📫 联系与合作
+
+<!-- TODO: 如有简历 PDF、公众号或其他社交账号，在下面表格中补充 -->
 
 | 渠道 | 链接 / 账号 |
 | :--- | :--- |
@@ -168,6 +178,6 @@
 
 ⭐ 如果某个项目对你有帮助，欢迎点个 Star！
 
-`Made with ❤️ by Casey lee`
+`Built with code, curiosity and a soldering iron by Casey lee`
 
 </div>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Casey lee — 嵌入式固件工程师，专注 MCU / RTOS / CAN-bus、农业装备与工业电子。">
-  <title>Casey lee — 嵌入式固件工程师</title>
+  <meta name="description" content="Casey lee — 嵌入式开发工程师 × 产品经理，专注 MCU / RTOS / CAN-bus、农业装备与工业电子的产品化落地。">
+  <title>Casey lee — 嵌入式开发工程师 × 产品经理</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -293,24 +293,24 @@
       <li><a href="#contact">联系</a></li>
     </ul>
     <div class="nav-action">
-      <span class="status-pill"><i></i>OPEN TO WORK</span>
-      <a href="mailto:lqz8802@gmail.com" class="btn btn-primary btn-small">联系我 ↗</a>
+      <span class="status-pill"><i></i>BUILDING</span>
+      <a href="mailto:lqz8802@gmail.com" class="btn btn-primary btn-small">聊聊 ↗</a>
     </div>
   </nav>
 
   <section class="hero">
     <div class="container hero-grid">
       <div>
-        <div class="eyebrow">Embedded Firmware Engineer</div>
-        <h1>你好，我是 Casey —<br><em>把想法写进固件的人</em></h1>
+        <div class="eyebrow">Embedded Engineer × Product Thinker</div>
+        <h1>你好，我是 Casey —<br><em>把需求变成能跑的固件</em></h1>
         <p class="hero-desc">
-          我构建面向农业装备与工业电子的实时嵌入式系统：RTOS 任务调度、CAN 总线通信、
-          多传感器信号采集，以及从原型到量产的工程化落地。
+          我既写固件，也做产品定义。面向农业装备与工业电子，从场景里的问题出发，
+          拆清功能边界，再把 RTOS 任务、CAN 通信、传感器信号链和升级机制落到板子上，验证到现场可用。
         </p>
         <div class="hero-links">
           <a href="https://github.com/TechCasey" target="_blank" rel="noopener" class="btn btn-primary">GitHub ↗</a>
-          <a href="#projects" class="btn btn-outline">看项目</a>
-          <a href="mailto:lqz8802@gmail.com" class="btn btn-outline">✉ 发邮件</a>
+          <a href="#projects" class="btn btn-outline">看作品</a>
+          <a href="mailto:lqz8802@gmail.com" class="btn btn-outline">✉ 聊想法</a>
         </div>
       </div>
 
@@ -326,7 +326,7 @@
             <p class="ok">✓ OTA bootloader ready</p>
             <p class="muted">// watchdog: FWDGT + SGM706</p>
           </div>
-          <div class="terminal-chips"><span>FreeRTOS V10.2.1</span><span>ARM Cortex-M33</span><span>Keil MDK</span></div>
+          <div class="terminal-chips"><span>需求 → 架构 → 验证</span><span>FreeRTOS V10.2.1</span><span>ARM Cortex-M33</span></div>
         </div>
       </div>
     </div>
@@ -347,12 +347,12 @@
       <div class="section-head">
         <div class="section-label">01 / About</div>
         <div class="section-title">关于我</div>
-        <div class="section-sub">做固件的人，也喜欢把过程写成文档</div>
+        <div class="section-sub">既定义问题，也把代码写到现场</div>
       </div>
       <div class="grid-2">
         <div class="info-card">
           <h3>🎯 我在做什么</h3>
-          <p>面向车辆控制器与农业电子的 MCU 固件架构与开发：CAN-bus 通信设计、FreeRTOS / RT-Thread 多任务调度、多传感器采集与量产级调试，覆盖原型验证到现场部署。</p>
+          <p>从真实场景定义产品功能边界，再做车辆控制器与农业电子的 MCU 固件架构：CAN-bus 通信、FreeRTOS / RT-Thread 多任务调度、多传感器采集与现场调试，覆盖原型验证到交付落地。</p>
         </div>
         <div class="info-card">
           <h3>🛠 核心工具链</h3>
@@ -373,23 +373,56 @@
   <section class="section">
     <div class="container">
       <div class="section-head">
-        <div class="section-label">02 / Value</div>
-        <div class="section-title">我能带来什么</div>
-        <!-- TODO: 这三条是展示草稿，如有真实交付数据请替换成具体数字或案例 -->
-        <div class="section-sub">面向团队与岗位的三个方面</div>
+        <div class="section-label">02 / Approach</div>
+        <div class="section-title">产品化方法</div>
+        <!-- TODO: 以下为展示草稿，可用你真实的产品案例替换 -->
+        <div class="section-sub">从模糊需求到可交付固件，四步闭环</div>
       </div>
-      <div class="grid-3">
+      <div class="grid-2">
         <div class="info-card">
-          <h3>🧩 固件架构</h3>
-          <p>从需求到任务划分、队列与缓冲区设计，输出清晰的分层结构，让后续移植、联调和迭代都更可控。</p>
+          <h3>① 问题定义</h3>
+          <p>先问场景真正要解决什么：边界条件、失效模式和现场约束是什么，避免把“功能列表”误当成产品。</p>
         </div>
         <div class="info-card">
-          <h3>📡 通信与升级</h3>
-          <p>CAN 2.0B / CAN FD、UART / RS485、SPI / I²C；环形缓冲与 CRC 校验支撑的 CAN OTA 工程实践。</p>
+          <h3>② 方案拆解</h3>
+          <p>按关注点划分 RTOS 任务与模块，硬件抽象和业务逻辑解耦，接口先定义再实现。</p>
         </div>
         <div class="info-card">
-          <h3>🔍 现场定位</h3>
-          <p>借助 RTT、看门狗与外部监控芯片，把偶发问题转化为可复现、可解释、可回归的工程案例。</p>
+          <h3>③ 原型验证</h3>
+          <p>用 Demo 快速打通信号链与通信链路，把“能跑”推进到“可复现、可调试、可演示”。</p>
+        </div>
+        <div class="info-card">
+          <h3>④ 文档沉淀</h3>
+          <p>README、注解源码与速查卡同步更新，把一次性经验变成下一次能直接复用的工程资产。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-label">03 / Now</div>
+        <div class="section-title">正在做</div>
+        <!-- TODO: 以下为展示草稿，请替换成你当前真实在做的事 -->
+        <div class="section-sub">一些进行中的整理与探索</div>
+      </div>
+      <div class="grid-2">
+        <div class="info-card">
+          <h3>📚 工程模板整理</h3>
+          <p>把 Controller-FreeRTOS 里的 RTOS 用法拆成可独立学习的模块，配注解源码与 API 速查卡。</p>
+        </div>
+        <div class="info-card">
+          <h3>🌾 传感器 Demo 系列</h3>
+          <p>串联肥料检测、播种计数与姿态监测，沉淀 ADC、定时器输入捕获与 CAN 上报的可复用实践。</p>
+        </div>
+        <div class="info-card">
+          <h3>📐 边缘视觉探索</h3>
+          <p>从图像预处理到表盘校正、指针拟合，打通指针仪表自动读数的完整链路。</p>
+        </div>
+        <div class="info-card">
+          <h3>✍️ 工程笔记</h3>
+          <p>记录看门狗策略、CAN OTA 环形缓冲、共享串口互斥保护这些“现场才知道”的细节。</p>
         </div>
       </div>
     </div>
@@ -398,7 +431,7 @@
   <section class="section" id="skills">
     <div class="container">
       <div class="section-head">
-        <div class="section-label">03 / Skills</div>
+        <div class="section-label">04 / Skills</div>
         <div class="section-title">技能与工具</div>
         <div class="section-sub">按使用深度分层，比“清单”更接近真实工作状态</div>
       </div>
@@ -434,9 +467,9 @@
   <section class="section" id="projects">
     <div class="container">
       <div class="section-head">
-        <div class="section-label">04 / Projects</div>
+        <div class="section-label">05 / Projects</div>
         <div class="section-title">精选项目</div>
-        <div class="section-sub">公开仓库里的工程实践 · 点击卡片查看源码与文档</div>
+        <div class="section-sub">每个项目从“要解决什么问题”讲起 · 点击卡片查看源码与文档</div>
       </div>
 
       <div class="projects">
@@ -444,7 +477,7 @@
         <a href="https://github.com/TechCasey/Controller-FreeRTOS" target="_blank" rel="noopener" class="project-card featured">
           <div class="project-top"><div class="project-icon">⚡</div><div class="project-arrow">↗</div></div>
           <div class="project-name">Controller-FreeRTOS · 工程模式参考</div>
-          <div class="project-desc">车规级 GD32A50x（Cortex-M33）+ FreeRTOS V10.2.1。四个独立模块覆盖任务/队列/信号量、CAN OTA、UART-DMA 与双看门狗，附带注解源码与 API 速查卡。</div>
+          <div class="project-desc">解决的问题：把量产代码里的 RTOS 用法整理成可复用模式。车规级 GD32A50x（Cortex-M33）+ FreeRTOS V10.2.1，四个独立模块覆盖任务/队列/信号量、CAN OTA、UART-DMA 与双看门狗，附带注解源码与 API 速查卡。</div>
           <div class="tags"><span class="tag">FreeRTOS</span><span class="tag">GD32A50x</span><span class="tag">CAN OTA</span><span class="tag">Keil MDK</span></div>
         </a>
 
@@ -519,19 +552,19 @@
   <section class="section" id="contact">
     <div class="container">
       <div class="section-head">
-        <div class="section-label">05 / Contact</div>
+        <div class="section-label">06 / Contact</div>
         <div class="section-title">联系我</div>
-        <div class="section-sub">欢迎聊机会、合作，或单纯交流嵌入式工程</div>
+        <div class="section-sub">欢迎聊项目、合作，或单纯交流嵌入式与产品</div>
       </div>
 
-      <!-- TODO: 求职意向文案为草稿，请按真实期望修改 -->
+      <!-- TODO: 合作邀约文案为展示草稿，可按真实偏好修改 -->
       <div class="cta">
         <div>
-          <div class="eyebrow">Open to Work</div>
-          <h3>正在寻找嵌入式 / 固件 / 物联网方向的机会</h3>
-          <p>如果你在找一位能把想法落到板子上、并愿意把过程写成文档的人，欢迎聊聊。全职机会优先，也开放长期项目合作。</p>
+          <div class="eyebrow">Open to Collaborate</div>
+          <h3>有想法？我们可以一起把它做成产品</h3>
+          <p>从需求定义、原型验证到固件交付，我习惯把模糊的问题拆成能落地的方案。如果你也在做嵌入式或智能硬件，欢迎交换想法。</p>
         </div>
-        <a href="mailto:lqz8802@gmail.com" class="btn btn-primary">发邮件聊聊 ↗</a>
+        <a href="mailto:lqz8802@gmail.com" class="btn btn-primary">聊聊想法 ↗</a>
       </div>
 
       <div class="contact-grid">

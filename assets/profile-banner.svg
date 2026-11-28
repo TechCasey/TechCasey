@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Casey lee - Embedded Firmware Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Casey lee - 嵌入式开发工程师 与 产品经理">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#f5f3ff"/>
@@ -37,20 +37,20 @@
     <circle cx="1050" cy="232" r="7"/>
   </g>
 
-  <rect x="64" y="46" width="188" height="32" rx="16" fill="#ffffff" opacity="0.92"/>
+  <rect x="64" y="46" width="252" height="32" rx="16" fill="#ffffff" opacity="0.92"/>
   <circle cx="84" cy="62" r="5" fill="#22c55e"/>
-  <text x="98" y="67" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1" fill="#6c63ff">OPEN TO WORK</text>
+  <text x="98" y="67" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.8" fill="#6c63ff">BUILDING · OPEN TO COLLAB</text>
 
-  <text x="64" y="146" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-2" fill="#18181b">Casey lee</text>
-  <text x="64" y="188" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="600" fill="url(#accent)">Embedded Firmware Engineer</text>
-  <text x="64" y="222" font-family="Inter, Arial, sans-serif" font-size="16" fill="#52525b">MCU · RTOS · CAN-bus · Agricultural &amp; Industrial Electronics</text>
+  <text x="64" y="142" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-2" fill="#18181b">Casey lee</text>
+  <text x="64" y="186" font-family="Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" fill="url(#accent)">嵌入式开发工程师 × 产品经理</text>
+  <text x="64" y="220" font-family="Inter, Arial, sans-serif" font-size="15" fill="#52525b">Embedded Engineer &amp; Product Thinker · MCU / RTOS / CAN-bus</text>
 
-  <g font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#3f3f46">
-    <rect x="64" y="246" width="156" height="32" rx="16" fill="#ffffff" opacity="0.9"/>
-    <text x="80" y="266">GD32 / STM32</text>
-    <rect x="232" y="246" width="190" height="32" rx="16" fill="#ffffff" opacity="0.9"/>
-    <text x="248" y="266">FreeRTOS / RT-Thread</text>
-    <rect x="434" y="246" width="152" height="32" rx="16" fill="#ffffff" opacity="0.9"/>
-    <text x="450" y="266">CAN FD / OTA</text>
+  <g font-family="Inter, Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="500" fill="#3f3f46">
+    <rect x="64" y="246" width="190" height="32" rx="16" fill="#ffffff" opacity="0.9"/>
+    <text x="80" y="266">需求 → 架构 → 验证</text>
+    <rect x="266" y="246" width="150" height="32" rx="16" fill="#ffffff" opacity="0.9"/>
+    <text x="282" y="266">GD32 / STM32</text>
+    <rect x="428" y="246" width="160" height="32" rx="16" fill="#ffffff" opacity="0.9"/>
+    <text x="444" y="266">FreeRTOS / CAN</text>
   </g>
 </svg>
