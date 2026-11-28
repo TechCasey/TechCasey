@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://github.com/TechCasey.png?size=200" width="150" alt="Casey lee 的 GitHub 头像" />
+<img src="https://raw.githubusercontent.com/TechCasey/TechCasey/main/assets/profile-banner.svg" width="100%" alt="Casey lee - Embedded Firmware Engineer" />
 
-<h1 align="center">👋 你好，我是 Casey lee</h1>
+<br />
+
+<img src="https://github.com/TechCasey.png?size=160" width="128" alt="Casey lee 的 GitHub 头像" />
+
+<h1 align="center">Casey lee</h1>
 
 <p align="center">
   <strong>嵌入式固件工程师 · Embedded Firmware Engineer</strong><br />
@@ -10,12 +14,31 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TechCasey"><img src="https://img.shields.io/badge/GitHub-@TechCasey-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-  <a href="mailto:lqz8802@gmail.com"><img src="https://img.shields.io/badge/Email-联系我-2E7D32?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://techcasey.github.io/TechCasey/"><img src="https://img.shields.io/badge/Site-个人主页-6c63ff?style=for-the-badge" alt="Personal Site" /></a>
+  <img src="https://img.shields.io/badge/Open%20to%20Work-看机会-2ea44f?style=for-the-badge" alt="Open to Work" />
+  <img src="https://img.shields.io/github/followers/TechCasey?style=for-the-badge&label=followers&color=6c63ff&logo=github&logoColor=white" alt="Followers" />
+  <img src="https://img.shields.io/github/repos/TechCasey?style=for-the-badge&label=public%20repos&color=0891b2" alt="Public repos" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/TechCasey">GitHub</a> ·
+  <a href="mailto:lqz8802@gmail.com">Email</a> ·
+  <a href="https://techcasey.github.io/TechCasey/">作品集</a>
 </p>
 
 </div>
+
+---
+
+## 🎯 求职意向 / Open to Work
+
+<!-- TODO: 以下为草稿，请按你的真实期望修改岗位、地点与合作方式 -->
+
+| 项目 | 内容 |
+| :--- | :--- |
+| 目标岗位 | 嵌入式软件工程师 / 固件工程师 / 车载电子或物联网控制器方向 |
+| 核心价值 | 从 0 到 1 搭建控制器固件架构；CAN 通信与 OTA 升级；多传感器信号链；现场问题定位 |
+| 合作方式 | 全职机会优先，也欢迎长期项目合作；远程或现场均可沟通 |
+| 联系我 | [lqz8802@gmail.com](mailto:lqz8802@gmail.com)，通常会在 1-2 个工作日内回复 |
 
 ---
 
@@ -32,6 +55,16 @@
 
 </details>
 
+### 我能带来什么
+
+<!-- TODO: 下面三条是展示用草稿，如有真实项目数据（交付数量、良率、效率提升等）请替换 -->
+
+| 能力 | 说明 |
+| :--- | :--- |
+| 🧩 固件架构 | 按业务边界划分 RTOS 任务与队列，硬件抽象与业务逻辑解耦，便于移植、调试与迭代。 |
+| 📡 通信与升级 | CAN 2.0B / CAN FD、UART / RS485、SPI / I²C；环形缓冲 + CRC16 的 CAN OTA 工程实践。 |
+| 🔍 现场问题定位 | J-Link / SEGGER RTT、独立看门狗与外部监控芯片组合，把偶发故障变成可复现的工程案例。 |
+
 ---
 
 ## 🛠️ 技术栈与技能
@@ -40,8 +73,8 @@
 | :--- | :--- |
 | 硬件平台 | `GD32A50x` `GD32F4xx` `STM32F1/F4` · ARM Cortex-M4 / M33 |
 | 实时系统 | `FreeRTOS V10.2.1` `RT-Thread` |
-| 通信与外设 | `CAN 2.0B` `CAN FD` `UART / RS485` `SPI` `I²C` `PWM` `ADC` |
-| 工具链 | `Keil MDK` `IAR` `J-Link` `SEGGER RTT` `GCC` |
+| 通信与外设 | `CAN 2.0B` `CAN FD` `UART / RS485` `SPI` `I²C` `PWM` `ADC / DMA` |
+| 工具链 | `Keil MDK` `IAR EWARM` `J-Link` `SEGGER RTT` `GCC / Make` |
 | 语言与脚本 | `C` `Python` `Shell` `LabVIEW` `HTML / CSS` |
 
 <p>
@@ -49,6 +82,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Shell-89E051?style=flat-square&logo=gnubash&logoColor=black" alt="Shell" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/LabVIEW-F7C74F?style=flat-square" alt="LabVIEW" />
 </p>
 
 ---
@@ -84,7 +118,7 @@
 - 技术栈：`Python` `OpenCV / 图像处理` `几何拟合`
 
 <details>
-<summary>更多仓库</summary>
+<summary>更多仓库：控制器、传感器与自动化</summary>
 
 | 项目 | 简介 |
 | :--- | :--- |
@@ -96,6 +130,8 @@
 | [LabVIEW-Tableware-Sorting](https://github.com/TechCasey/LabVIEW-Tableware-Sorting) | LabVIEW 餐具自动分拣与视觉检测系统 |
 | [VPS-Maintenance-Script](https://github.com/TechCasey/VPS-Maintenance-Script) | Linux VPS 交互式维护脚本：系统更新、端口 / 账户管理 |
 
+完整列表：[github.com/TechCasey?tab=repositories](https://github.com/TechCasey?tab=repositories)
+
 </details>
 
 ---
@@ -103,8 +139,6 @@
 ## 🤝 开源贡献
 
 目前暂无已合并的公开 Pull Request。我的开源方式主要是把可复用的工程模板、传感器 Demo 和调试经验公开在仓库里，欢迎通过 Issue 或 PR 交流。
-
-- [浏览全部公开仓库](https://github.com/TechCasey?tab=repositories)
 
 ---
 

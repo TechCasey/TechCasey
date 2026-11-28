@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Casey lee - Embedded Firmware Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="52%" stop-color="#eef6ff"/>
+      <stop offset="100%" stop-color="#e9faf7"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6c63ff"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#cfc9f5" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)" opacity="0.75"/>
+
+  <g fill="none" stroke="#6c63ff" stroke-width="2" opacity="0.32">
+    <path d="M770 48h105l42 42h180"/>
+    <path d="M820 108h92l52 52h182"/>
+    <path d="M710 232h142l48-48h252"/>
+    <path d="M900 48v60h55"/>
+  </g>
+  <g fill="#0891b2" opacity="0.55">
+    <circle cx="770" cy="48" r="5"/>
+    <circle cx="917" cy="90" r="5"/>
+    <circle cx="820" cy="108" r="5"/>
+    <circle cx="964" cy="160" r="5"/>
+    <circle cx="710" cy="232" r="5"/>
+    <circle cx="900" cy="184" r="5"/>
+  </g>
+  <g fill="#ffffff" opacity="0.9">
+    <circle cx="1097" cy="90" r="7"/>
+    <circle cx="1146" cy="184" r="7"/>
+    <circle cx="1050" cy="232" r="7"/>
+  </g>
+
+  <rect x="64" y="46" width="188" height="32" rx="16" fill="#ffffff" opacity="0.92"/>
+  <circle cx="84" cy="62" r="5" fill="#22c55e"/>
+  <text x="98" y="67" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1" fill="#6c63ff">OPEN TO WORK</text>
+
+  <text x="64" y="146" font-family="Inter, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-2" fill="#18181b">Casey lee</text>
+  <text x="64" y="188" font-family="Inter, Arial, sans-serif" font-size="25" font-weight="600" fill="url(#accent)">Embedded Firmware Engineer</text>
+  <text x="64" y="222" font-family="Inter, Arial, sans-serif" font-size="16" fill="#52525b">MCU · RTOS · CAN-bus · Agricultural &amp; Industrial Electronics</text>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#3f3f46">
+    <rect x="64" y="246" width="156" height="32" rx="16" fill="#ffffff" opacity="0.9"/>
+    <text x="80" y="266">GD32 / STM32</text>
+    <rect x="232" y="246" width="190" height="32" rx="16" fill="#ffffff" opacity="0.9"/>
+    <text x="248" y="266">FreeRTOS / RT-Thread</text>
+    <rect x="434" y="246" width="152" height="32" rx="16" fill="#ffffff" opacity="0.9"/>
+    <text x="450" y="266">CAN FD / OTA</text>
+  </g>
+</svg>
